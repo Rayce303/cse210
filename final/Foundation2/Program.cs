@@ -4,8 +4,6 @@ class Program
 {
     static void Main(string[] args)
     {
-        // Call the methods to get the packing label, the shipping label, and the total price of the order, and display the results
-        // of these methods.
         Product myProduct = new Product("Office Chair", "123", 10.0, 1);
         Product myProduct2 = new Product("Fish Tank", "FT-84", 50.0, 2);
         Product myProduct3 = new Product("Halloween mask", "Spook-12", 6.50, 5);
